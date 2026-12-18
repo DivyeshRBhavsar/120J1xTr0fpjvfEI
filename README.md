@@ -69,8 +69,7 @@ Recruiters search with keywords like *"data analyst"* or *"aspiring human resour
 │   ├── README.md
 │   └── notebooks/         ← extraction + split (2 students) · scorer A/B · retrieval · live demo
 └── docs/
-    ├── v1-to-v2.md        ← what changed, problem by problem, and how to compare the numbers
-    └── workshop/          ← slides and reading script from the workshop based on this project
+    └── v1-to-v2.md        ← what changed, problem by problem, and how to compare the numbers
 ```
 
 **Where to start:**
